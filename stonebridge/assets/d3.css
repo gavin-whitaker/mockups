@@ -1,0 +1,50 @@
+/* 3 Dark Evergreen */
+body{background:#F4F1EA;color:#232a26;font-family:'Nunito Sans',system-ui,sans-serif;font-size:19px}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;color:#1F3329}
+.nav{background:#1F3329;color:#F4F1EA;border-bottom:1px solid rgba(184,151,90,.45)}
+.nav .links a{color:#F4F1EA}
+.nav-phone{color:#F4F1EA}
+.brand img{height:70px}
+.btn{letter-spacing:.04em}
+.btn-primary{background:#B8975A;color:#1b241e;border-color:#B8975A}
+.nav .btn-primary{background:transparent;color:#F4F1EA;border-color:#B8975A}
+.btn-outline{border-color:#1F3329;color:#1F3329}
+.btn-outline-light{border-color:#F4F1EA;color:#F4F1EA}
+.menu-panel{background:#1F3329;border:1px solid rgba(184,151,90,.5)}
+.menu-panel a{color:#F4F1EA}
+.hero{position:relative;color:#F4F1EA;text-align:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.hero::after{content:"";position:absolute;inset:0;background:rgba(15,28,21,.62)}
+.hero-in{position:relative;z-index:2;padding:72px 0 96px;display:flex;flex-direction:column;align-items:center}
+.hero-logo{width:300px;height:auto;margin-bottom:36px}
+.hero h1{color:#F4F1EA;font-size:84px;font-weight:600;margin-bottom:22px}
+.eyebrow{color:#d9c294;letter-spacing:.28em}
+.brass-rule{width:120px;height:1px;background:#B8975A;margin:6px 0 26px}
+.hero .lead{max-width:680px;font-size:21px;color:#f1ede4}
+.hero-btns{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+.h3 .btn-primary{background:#B8975A;color:#1b241e}
+.label{color:#8a6d36;letter-spacing:.26em;font-size:14px}
+.sec h2{font-size:58px}
+.sec-head h2::after{content:"";display:block;width:72px;height:1px;background:#B8975A;margin:18px auto 0}
+.about h2::after,.tour h2::after{content:"";display:block;width:72px;height:1px;background:#B8975A;margin-top:18px}
+.alt{background:#EAE5DA}
+.about-media img{border:1px solid #B8975A;padding:10px;background:#fff}
+.about-note{font-family:'Cormorant Garamond',serif;font-size:26px;font-style:italic;color:#1F3329}
+.care-card{background:#F4F1EA;border:1px solid #ddd5c5;border-top:3px solid #B8975A;text-align:center}
+.care-card h3{font-size:36px}
+.care-ico{color:#496E6E}
+.care-card li{padding-left:0}
+.care-card li::before{display:none}
+.care-card li{border-top:1px solid #e3dccf}
+.amen{text-align:center;border-bottom:1px solid #ddd5c5}
+.amen .ico{color:#496E6E}
+.amen h3{font-size:27px}
+.loc-card{background:#fff;border:1px solid #ddd5c5}
+.loc-town{color:#8a6d36}
+.loc-body h3{font-size:32px}
+.loc-contact .ico,.tour-contact .ico{color:#496E6E}
+.tour-form{background:#fff;border:1px solid #ddd5c5;border-top:3px solid #B8975A}
+.footer{background:#1F3329;color:#e9e4d8;border-top:1px solid #B8975A}
+.footer h3{color:#d9c294;font-family:'Nunito Sans',sans-serif;font-size:15px;letter-spacing:.22em;text-transform:uppercase}
+.foot-bottom{background:#182820}
+@media(max-width:600px){.hero h1{font-size:48px!important}.hero-logo{width:220px}.sec h2{font-size:40px!important}}

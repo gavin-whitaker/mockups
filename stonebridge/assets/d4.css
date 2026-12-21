@@ -1,0 +1,50 @@
+/* 4 Modern Sans */
+body{background:#FFFFFF;color:#1E2A2A;font-family:Manrope,system-ui,sans-serif}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;font-weight:700;letter-spacing:-.025em;color:#1E2A2A}
+.nav{background:#fff;border-bottom:1px solid #dfe3e1}
+.links a{font-weight:600;font-size:17px}
+.btn{border-radius:0;font-weight:700}
+.btn-primary{background:#496E6E;color:#fff;border-color:#496E6E}
+.btn-primary:hover{background:#3a5858}
+.btn-outline{border-color:#1E2A2A;color:#1E2A2A}
+.menu-panel{background:#fff;border:1px solid #dfe3e1}
+.label,.eyebrow,.loc-town{font-weight:800;letter-spacing:.2em;font-size:14px;color:#496E6E}
+.hero{position:relative;padding-bottom:0}
+.hero-photo{width:100%;height:620px;overflow:hidden;background:#dfe3e1}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 55%}
+.hero>.wrap{position:relative}
+.hero-card{background:#fff;max-width:680px;padding:56px 56px 48px;margin-top:-230px;position:relative;z-index:2;border-top:6px solid #496E6E;box-shadow:0 0 0 1px #e6e9e7}
+.hero h1{font-size:60px;line-height:1.05}
+.hero .lead{font-size:20px;color:#34403f}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.about{padding-top:80px}
+.sec h2{font-size:44px}
+.sec-head{text-align:left;margin-left:0;max-width:720px}
+.sec-head .label::before{content:"";display:inline-block;width:32px;height:2px;background:#496E6E;vertical-align:middle;margin-right:12px}
+.alt{background:#F1F3F2}
+.about-media img{aspect-ratio:1/1}
+.about-note{font-weight:600;font-size:20px;border-top:1px solid #dfe3e1;padding-top:20px}
+.care-grid{gap:0;border:1px solid #d9dedb;background:#fff}
+.care-card{padding:44px 36px}
+.care-card+.care-card{border-left:1px solid #d9dedb}
+.care-card h3{font-size:28px}
+.care-ico{color:#496E6E}
+.care-card li{border-top:1px solid #e6e9e7}
+.amenities{background:#D9E2D8}
+.amen-grid{gap:0;border-top:1px solid #b9c6b8;border-left:1px solid #b9c6b8}
+.amen{padding:32px 28px;border-right:1px solid #b9c6b8;border-bottom:1px solid #b9c6b8}
+.amen .ico{color:#2f4d4d}
+.amen h3{font-size:21px}
+.gal-grid{gap:8px}
+.loc-grid{gap:0;border-top:1px solid #cfd5d2;border-bottom:1px solid #cfd5d2}
+.loc-card+.loc-card{border-left:1px solid #cfd5d2}
+.loc-body{padding:28px 32px 36px}
+.loc-body h3{font-size:24px}
+.loc-contact .ico,.tour-contact .ico{color:#496E6E}
+.tour-form{background:#fff;border:1px solid #d9dedb;border-radius:0}
+.tour-form input,.tour-form select,.tour-form textarea{border-radius:0;border-color:#8d9794}
+.footer{background:#F1F3F2;color:#1E2A2A;border-top:1px solid #d9dedb}
+.footer h3{font-size:14px;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:#496E6E}
+.foot-bottom{border-top:1px solid #d9dedb}
+@media(max-width:860px){.care-card+.care-card{border-left:0;border-top:1px solid #d9dedb}.loc-card+.loc-card{border-left:0;border-top:1px solid #cfd5d2}.hero-photo{height:440px}.hero-card{margin-top:-120px;padding:40px 32px}}
+@media(max-width:600px){.hero-photo{height:300px}.hero-card{margin:0 -18px;padding:32px 22px 28px;margin-top:-60px;width:calc(100% + 36px)}.hero h1{font-size:38px!important}}

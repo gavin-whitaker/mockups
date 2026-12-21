@@ -1,0 +1,41 @@
+/* 1 Teal & Ivory */
+body{background:#F8F7F3;color:#2B2F2E;font-family:Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:500;color:#2E4A4A}
+.nav{background:#F8F7F3;border-bottom:1px solid #d6dfdd}
+.links a:hover{color:#496E6E}
+.btn-primary{background:#2E4A4A;color:#fff;border-color:#2E4A4A}
+.btn-primary:hover{background:#496E6E;border-color:#496E6E}
+.btn-outline{border-color:#2E4A4A;color:#2E4A4A}
+.btn-outline-light{border-color:#fff;color:#fff}
+.menu-panel{background:#fff;border:1px solid #d6dfdd}
+.hero{position:relative;min-height:680px;display:flex;align-items:center;color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,52,52,.92) 0%,rgba(36,62,62,.8) 38%,rgba(46,74,74,.25) 70%,rgba(46,74,74,.05) 100%)}
+.hero-in{position:relative;z-index:2;padding:80px 0}
+.hero-copy{max-width:620px}
+.hero h1{color:#fff;font-size:68px;line-height:1.08}
+.eyebrow{color:#cfe0de}
+.lead{font-size:21px;color:#f1f5f4}
+.hero-btns{display:flex;gap:16px;flex-wrap:wrap;margin-top:32px}
+.h1 .btn-primary{background:#fff;color:#2E4A4A;border-color:#fff}
+.label{color:#496E6E}
+.sec h2{font-size:46px;display:inline-block}
+.sec-head h2,.about h2,.tour h2{padding-bottom:14px;border-bottom:2px solid #496E6E}
+.alt{background:#E3ECEB}
+.about-note{border-left:3px solid #496E6E;padding-left:20px;font-family:Lora,serif;font-size:21px;color:#2E4A4A}
+.care-card{background:#fff;border:1px solid #c9d6d4}
+.care-ico{color:#496E6E}
+.care-card li{border-top:1px solid #e3eae9}
+.amen{background:#fff;border:1px solid #d6dfdd}
+.amen .ico{color:#496E6E}
+.amenities{background:#F8F7F3}
+.loc-card{background:#fff;border:1px solid #c9d6d4}
+.loc-town{color:#496E6E}
+.loc-contact .ico{color:#496E6E}
+.tour-contact .ico{color:#496E6E}
+.tour-form{background:#fff;border:1px solid #c9d6d4}
+.footer{background:#2E4A4A;color:#e6eeee}
+.footer h3{color:#fff;font-family:Inter,sans-serif;font-weight:600;letter-spacing:.04em}
+.footer .foot-brand img{background:#F8F7F3;padding:10px 14px}
+.foot-bottom{background:#263e3e}
+@media(max-width:600px){.hero{min-height:560px}.hero::after{background:linear-gradient(180deg,rgba(30,52,52,.78),rgba(30,52,52,.92))}.hero h1{font-size:42px!important}}
